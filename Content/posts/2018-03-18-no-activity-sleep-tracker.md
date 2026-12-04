@@ -1,5 +1,5 @@
 ---
-title: "No Activity Sleep Tracker"
+title: No Activity Sleep Tracker
 date: 2018-03-18 19:58
 tags: ios, apps
 description: Tracking sleep with the minimum amount of fuss.

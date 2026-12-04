@@ -8,19 +8,26 @@ struct Games: StaticPage {
     var body: some HTML {
         Text("Games")
             .font(.title1)
+            .class("page-title")
 
         Text("A couple of small games I've made that you can play in the browser.")
+            .class("page-lead")
 
-        Text {
-            Link("Social Distancing", target: "/games/social-distancing/")
-        }
-        .font(.title3)
-        Text("A GameMaker Studio experiment from the early days of the pandemic. Keep your distance from sneezing people and collect the sought-after toilet rolls.")
+        for game in SiteContent.games {
+            Section {
+                Text {
+                    Link(game.name, target: game.url)
+                    " "
+                    Span("(\(game.year))")
+                        .class("project-note")
+                }
+                .font(.title3)
+                .class("project-title")
 
-        Text {
-            Link("Pull Request", target: "/games/pull-request/")
+                Text(game.description)
+                    .class("project-description")
+            }
+            .class("project")
         }
-        .font(.title3)
-        Text("You are the last human PR reviewer in an AI company. Review the deluge, find the flaws and ship yourself out of a job.")
     }
 }

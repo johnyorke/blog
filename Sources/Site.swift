@@ -15,16 +15,16 @@ struct IgniteWebsite {
 }
 
 struct JohnYorkeSite: Site {
-    var name = "johnyorke.me"
-    var titleSuffix = " – johnyorke.me"
+    var name = "John Yorke"
+    var titleSuffix = ""
     var url = URL(static: "https://www.johnyorke.me")
     var author = "John Yorke"
 
     var homePage = Home()
     var tagPage = Tags()
-    var layout = MacintoshLayout()
-    var lightTheme: (any Theme)? = MacintoshTheme()
-    var darkTheme: (any Theme)? = nil
+    var layout = MainLayout()
+    var lightTheme: (any Theme)? = SerifTheme(colorScheme: .light)
+    var darkTheme: (any Theme)? = SerifTheme(colorScheme: .dark)
     var staticPages: [any StaticPage] = [About(), Projects(), Games()]
     var articlePages: [any ArticlePage] = [BlogPost()]
     var feedConfiguration = FeedConfiguration(mode: .full, contentCount: 20)
