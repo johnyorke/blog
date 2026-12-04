@@ -1,1 +1,44 @@
-<!doctype html><html lang="en" data-light-theme="macintosh-light"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="author" content="John Yorke" /><meta name="generator" content="Ignite v0.6.0" /><title>Games – johnyorke.me</title><link href="/css/bootstrap.min.css" rel="stylesheet" /><link href="/css/prism-xcode-light.css" rel="stylesheet" data-highlight-theme="xcode-light" /><link href="/css/prism-plugins.css" rel="stylesheet" /><link href="/css/bootstrap-icons.min.css" rel="stylesheet" /><link href="/css/ignite-core.min.css" rel="stylesheet" /><link href="https://www.johnyorke.me/games" rel="canonical" /><meta property="og:site_name" content="johnyorke.me" /><meta property="og:title" content="Games" /><meta name="twitter:title" content="Games" /><meta property="og:url" content="https://www.johnyorke.me/games" /><meta name="twitter:domain" content="johnyorke.me" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:dnt" content="on" /><link href="/css/macintosh.css" rel="stylesheet" /></head><body><div class="mac-screen"><div class="mac-menu-bar"><a href="/" class="mac-menu-apple" aria-label="johnyorke.me home"></a><a href="/" class="mac-menu-item">Blog</a><a href="/about/" class="mac-menu-item">About</a><a href="/projects/" class="mac-menu-item">Projects</a><a href="/games/" class="mac-menu-item">Games</a><span class="mac-menu-name">johnyorke.me</span></div><div class="mac-desktop"><div class="mac-desktop-icons"><a href="/" class="mac-desktop-icon mac-disk-icon">Macintosh HD</a><a href="/about/" class="mac-desktop-icon mac-document-icon">About</a></div><div class="mac-window"><div class="mac-title-bar"><a href="/" class="mac-close-box" aria-label="Close window and go home"></a><span class="mac-window-title">Games - johnyorke.me</span><span class="mac-zoom-box"></span></div><div class="mac-window-content"><div class="ig-main-content"><h1>Games</h1><p>A couple of small games I've made that you can play in the browser.</p><h3><a href="/games/social-distancing/">Social Distancing</a></h3><p>A GameMaker Studio experiment from the early days of the pandemic. Keep your distance from sneezing people and collect the sought-after toilet rolls.</p><h3><a href="/games/pull-request/">Pull Request</a></h3><p>You are the last human PR reviewer in an AI company. Review the deluge, find the flaws and ship yourself out of a job.</p></div></div><div class="mac-status-bar"><span class="mac-status-left">johnyorke.me</span><span class="mac-status-right">Macintosh System 1.0</span></div></div><span class="mac-desktop-icon mac-trash-icon">Trash</span></div></div><script src="/js/bootstrap.bundle.min.js"></script><script src="/js/syntax-highlighting.js"></script><script src="/js/ignite-core.js"></script></body></html>
+<!doctype html><html lang="en" data-light-theme="serif-light" data-dark-theme="serif-dark"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="author" content="John Yorke" /><meta name="generator" content="Ignite v0.6.0" /><title>Games</title><link href="/css/bootstrap.min.css" rel="stylesheet" /><link href="/css/prism-xcode-light.css" rel="stylesheet" data-highlight-theme="xcode-light" /><link href="/css/prism-plugins.css" rel="stylesheet" /><link href="/css/bootstrap-icons.min.css" rel="stylesheet" /><link href="/css/ignite-core.min.css" rel="stylesheet" /><link href="https://www.johnyorke.me/games" rel="canonical" /><script>(function() {
+    function getThemePreference() {
+        return localStorage.getItem('custom-theme') || 'auto';
+    }
+
+    function applyTheme(themeID) {
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const lightThemeID = document.documentElement.getAttribute('data-light-theme') || 'light';
+        const darkThemeID = document.documentElement.getAttribute('data-dark-theme') || 'dark';
+        const actualThemeID = themeID === 'auto' ? (prefersDark ? darkThemeID : lightThemeID) : themeID;
+
+        document.documentElement.setAttribute('data-bs-theme', actualThemeID);
+        document.documentElement.setAttribute('data-theme-state', themeID);
+    }
+
+    function applySyntaxTheme() {
+        const syntaxTheme = getComputedStyle(document.documentElement)
+            .getPropertyValue('--syntax-highlight-theme').trim().replace(/"/g, '');
+
+        if (!syntaxTheme) return;
+
+        document.querySelectorAll('link[data-highlight-theme]').forEach(link => {
+            link.setAttribute('disabled', 'disabled');
+        });
+
+        const themeLink = document.querySelector(`link[data-highlight-theme="${syntaxTheme}"]`);
+        if (themeLink) {
+            themeLink.removeAttribute('disabled');
+        }
+    }
+
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+        const currentTheme = getThemePreference();
+        if (currentTheme === 'auto') {
+            applyTheme('auto');
+            applySyntaxTheme();
+        }
+    });
+
+    const savedTheme = getThemePreference();
+    applyTheme(savedTheme);
+    applySyntaxTheme();
+})();
+</script><meta property="og:site_name" content="John Yorke" /><meta property="og:title" content="Games" /><meta name="twitter:title" content="Games" /><meta property="og:url" content="https://www.johnyorke.me/games" /><meta name="twitter:domain" content="johnyorke.me" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:dnt" content="on" /><link href="/css/site.css" rel="stylesheet" /></head><body><div class="site-wrapper"><div class="site-header"><div class="site-header-inner"><a href="/" class="site-name">John Yorke</a><div class="site-nav"><a href="/">Writing</a><a href="/about/">About</a><a href="/projects/">Projects</a><a href="/games/" aria-current="page">Games</a></div></div></div><div class="site-main"><div class="site-container"><div class="ig-main-content"><h1 class="page-title">Games</h1><p class="page-lead">A couple of small games I've made that you can play in the browser.</p><div class="project"><h3 class="project-title"><a href="/games/social-distancing/">Social Distancing</a> <span class="project-note">(2020)</span></h3><p class="project-description">A GameMaker Studio experiment from the early days of the pandemic. Keep your distance from sneezing people and collect the sought-after toilet rolls.</p></div><div class="project"><h3 class="project-title"><a href="/games/pull-request/">Pull Request</a> <span class="project-note">(2026)</span></h3><p class="project-description">You are the last human PR reviewer in an AI company. Review the deluge, find the flaws and ship yourself out of a job.</p></div></div></div></div></div><script src="/js/bootstrap.bundle.min.js"></script><script src="/js/syntax-highlighting.js"></script><script src="/js/ignite-core.js"></script></body></html>
