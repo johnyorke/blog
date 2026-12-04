@@ -8,13 +8,17 @@ struct About: StaticPage {
     var body: some HTML {
         Text("About")
             .font(.title1)
+            .class("page-title")
 
-        Text("I live and work in Milton Keynes, UK. I'm the husband to a wonderful wife, and father to two extremely noisy children.")
+        Section {
+            Text("I have been an iOS engineer since 2013. This site is where I write about software development, design and the things I'm making.")
 
-        Text {
-            "The views and code-quality presented on this site are not reflective of my "
-            Link("current employer", target: "http://www.monzo.com")
-            "."
+            Text {
+                "The views and code-quality presented on this site are not reflective of my "
+                Link("current employer", target: "http://www.monzo.com")
+                "."
+            }
         }
+        .class("rich-text")
     }
 }

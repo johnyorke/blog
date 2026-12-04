@@ -1,5 +1,5 @@
 ---
-title: "Keeping External Dependencies On The Outer Layer"
+title: Keeping External Dependencies On The Outer Layer
 date: 2020-02-09 19:58
 tags: ios, swift, development
 description: A technique to keep external dependencies on the outer layer of your apps.

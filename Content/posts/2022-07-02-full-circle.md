@@ -1,5 +1,5 @@
 ---
-title: "Full circle"
+title: Full circle
 date: 2022-07-02 00:00
 tags: ios, swift, development, ipad
 description: Sometimes in software development you look at a system and think that the only way forward is a complete rewrite.
