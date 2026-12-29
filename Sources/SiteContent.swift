@@ -75,22 +75,10 @@ enum SiteContent {
             description: "You are the last human PR reviewer in an AI company. Review the deluge, find the flaws and ship yourself out of a job."
         ),
         SiteLink(
-            name: "Real Quiz: The Office",
-            url: "/games/real-quiz/the-office/",
+            name: "Real Quiz",
+            url: "/games/real-quiz/",
             year: "2026",
-            description: "Ten questions on The Office (UK), as put to Jimi Famurewa in the 2026 Celebrity Mastermind Christmas special. A simple quiz — type your answers, close enough counts."
-        ),
-        SiteLink(
-            name: "Real Quiz: Only Fools and Horses",
-            url: "/games/real-quiz/only-fools-and-horses/",
-            year: "2026",
-            description: "Twelve questions on Only Fools and Horses, as put to Katie Williams on Mastermind in 2022. A simple quiz — type your answers, close enough counts."
-        ),
-        SiteLink(
-            name: "Real Quiz: Tintin",
-            url: "/games/real-quiz/tintin/",
-            year: "2026",
-            description: "Eleven questions on the Tintin books of Hergé, as put to James Clayton on Mastermind in 2026. A simple quiz — type your answers, close enough counts."
+            description: "Mastermind specialist subjects turned into a simple quiz. Type your answers — close enough counts."
         )
     ]
 }
