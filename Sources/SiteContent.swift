@@ -85,6 +85,12 @@ enum SiteContent {
             url: "/games/real-quiz/only-fools-and-horses/",
             year: "2026",
             description: "Twelve questions on Only Fools and Horses, as put to Katie Williams on Mastermind in 2022. A simple quiz — type your answers, close enough counts."
+        ),
+        SiteLink(
+            name: "Real Quiz: Tintin",
+            url: "/games/real-quiz/tintin/",
+            year: "2026",
+            description: "Eleven questions on the Tintin books of Hergé, as put to James Clayton on Mastermind in 2026. A simple quiz — type your answers, close enough counts."
         )
     ]
 }
