@@ -4,7 +4,7 @@ on:
   push:
     branches: [master, ignite]
   repository_dispatch:
-    types: [pull-request-updated, big-quiz-updated]
+    types: [pull-request-updated, real-quiz-updated]
   workflow_dispatch:
 
 concurrency:
@@ -40,27 +40,27 @@ jobs:
           mkdir -p ../assets/games/pull-request
           cp -R dist/. ../assets/games/pull-request/
 
-      - name: Checkout big-quiz game
+      - name: Checkout real-quiz game
         uses: actions/checkout@v4
         with:
-          repository: johnyorke/big-quiz
-          path: big-quiz-src
+          repository: johnyorke/real-quiz
+          path: real-quiz-src
 
-      - name: Set up Node for big-quiz
+      - name: Set up Node for real-quiz
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: big-quiz-src/package-lock.json
+          cache-dependency-path: real-quiz-src/package-lock.json
 
-      - name: Build big-quiz game
+      - name: Build real-quiz game
         run: |
-          cd big-quiz-src
+          cd real-quiz-src
           npm ci
           npm run build
-          rm -rf ../assets/games/big-quiz/the-office
-          mkdir -p ../assets/games/big-quiz/the-office
-          cp -R dist/. ../assets/games/big-quiz/the-office/
+          rm -rf ../assets/games/real-quiz
+          mkdir -p ../assets/games/real-quiz
+          cp -R dist/. ../assets/games/real-quiz/
 
       - name: Install Ignite
         run: |
