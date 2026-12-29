@@ -73,6 +73,12 @@ enum SiteContent {
             url: "/games/pull-request/",
             year: "2026",
             description: "You are the last human PR reviewer in an AI company. Review the deluge, find the flaws and ship yourself out of a job."
+        ),
+        SiteLink(
+            name: "Big Quiz: The Office",
+            url: "/games/big-quiz/the-office/",
+            year: "2026",
+            description: "Ten questions on The Office (UK), as put to Jimi Famurewa in the 2026 Celebrity Mastermind Christmas special. Type your answers — close enough counts."
         )
     ]
 }
